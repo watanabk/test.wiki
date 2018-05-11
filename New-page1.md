@@ -3,6 +3,6 @@
 
 This is minions!
 
-```xml
+```xml:aaa.xml
 <test>aaa</test>
 ```
